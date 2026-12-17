@@ -1,0 +1,40 @@
+00000000000013d0 <multiply>:
+    13d0:	endbr64
+    13d4:	lea    r8,[rip+0x112d4e5]        # 112e8c0 <B>
+    13db:	lea    r10,[rip+0x2257d5e]        # 2259140 <A>
+    13e2:	xor    r9d,r9d
+    13e5:	lea    r11,[rip+0x2c54]        # 4040 <C>
+    13ec:	add    r8,0x112a880
+    13f3:	imul   rdx,r9,0x2ee0
+    13fa:	lea    rcx,[rip+0x112d4bf]        # 112e8c0 <B>
+    1401:	mov    rdi,r10
+    1404:	add    rdx,r11
+    1407:	vbroadcastsd ymm2,QWORD PTR [rdi]
+    140c:	vbroadcastsd ymm1,QWORD PTR [rdi+0x8]
+    1412:	lea    rsi,[rcx+0x2ee0]
+    1419:	xor    eax,eax
+    141b:	nop    DWORD PTR [rax+0x0]
+    141f:	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    142a:	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1435:	data16 cs nop WORD PTR [rax+rax*1+0x0]
+    1440:	vmovapd ymm0,YMMWORD PTR [rcx+rax*1]
+    1445:	vfmadd213pd ymm0,ymm2,YMMWORD PTR [rdx+rax*1]
+    144b:	vmovapd YMMWORD PTR [rdx+rax*1],ymm0
+    1450:	vfmadd231pd ymm0,ymm1,YMMWORD PTR [rsi+rax*1]
+    1456:	vmovapd YMMWORD PTR [rdx+rax*1],ymm0
+    145b:	add    rax,0x20
+    145f:	cmp    rax,0x2ee0
+    1465:	jne    1440 <multiply+0x70>
+    1467:	add    rcx,0x5dc0
+    146e:	add    rdi,0x10
+    1472:	cmp    rcx,r8
+    1475:	jne    1407 <multiply+0x37>
+    1477:	inc    r9
+    147a:	add    r10,0x2ee0
+    1481:	cmp    r9,0x5dc
+    1488:	jne    13f3 <multiply+0x23>
+    148e:	vzeroupper
+    1491:	ret
+    1492:	nop    DWORD PTR [rax]
+    1495:	data16 cs nop WORD PTR [rax+rax*1+0x0]
+

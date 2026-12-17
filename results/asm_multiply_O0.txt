@@ -1,0 +1,62 @@
+000000000000124e <multiply>:
+    124e:	endbr64
+    1252:	push   rbp
+    1253:	mov    rbp,rsp
+    1256:	mov    DWORD PTR [rbp-0xc],0x0
+    125d:	jmp    134c <multiply+0xfe>
+    1262:	mov    DWORD PTR [rbp-0x8],0x0
+    1269:	jmp    133b <multiply+0xed>
+    126e:	mov    DWORD PTR [rbp-0x4],0x0
+    1275:	jmp    132a <multiply+0xdc>
+    127a:	mov    eax,DWORD PTR [rbp-0x4]
+    127d:	cdqe
+    127f:	mov    edx,DWORD PTR [rbp-0xc]
+    1282:	movsxd rdx,edx
+    1285:	imul   rdx,rdx,0x5dc
+    128c:	add    rax,rdx
+    128f:	lea    rdx,[rax*8+0x0]
+    1297:	lea    rax,[rip+0x2257ea2]        # 2259140 <C>
+    129e:	movsd  xmm1,QWORD PTR [rdx+rax*1]
+    12a3:	mov    eax,DWORD PTR [rbp-0x8]
+    12a6:	cdqe
+    12a8:	mov    edx,DWORD PTR [rbp-0xc]
+    12ab:	movsxd rdx,edx
+    12ae:	imul   rdx,rdx,0x5dc
+    12b5:	add    rax,rdx
+    12b8:	lea    rdx,[rax*8+0x0]
+    12c0:	lea    rax,[rip+0x2d79]        # 4040 <A>
+    12c7:	movsd  xmm2,QWORD PTR [rdx+rax*1]
+    12cc:	mov    eax,DWORD PTR [rbp-0x4]
+    12cf:	cdqe
+    12d1:	mov    edx,DWORD PTR [rbp-0x8]
+    12d4:	movsxd rdx,edx
+    12d7:	imul   rdx,rdx,0x5dc
+    12de:	add    rax,rdx
+    12e1:	lea    rdx,[rax*8+0x0]
+    12e9:	lea    rax,[rip+0x112d5d0]        # 112e8c0 <B>
+    12f0:	movsd  xmm0,QWORD PTR [rdx+rax*1]
+    12f5:	mulsd  xmm0,xmm2
+    12f9:	addsd  xmm0,xmm1
+    12fd:	mov    eax,DWORD PTR [rbp-0x4]
+    1300:	cdqe
+    1302:	mov    edx,DWORD PTR [rbp-0xc]
+    1305:	movsxd rdx,edx
+    1308:	imul   rdx,rdx,0x5dc
+    130f:	add    rax,rdx
+    1312:	lea    rdx,[rax*8+0x0]
+    131a:	lea    rax,[rip+0x2257e1f]        # 2259140 <C>
+    1321:	movsd  QWORD PTR [rdx+rax*1],xmm0
+    1326:	add    DWORD PTR [rbp-0x4],0x1
+    132a:	cmp    DWORD PTR [rbp-0x4],0x5db
+    1331:	jle    127a <multiply+0x2c>
+    1337:	add    DWORD PTR [rbp-0x8],0x1
+    133b:	cmp    DWORD PTR [rbp-0x8],0x5db
+    1342:	jle    126e <multiply+0x20>
+    1348:	add    DWORD PTR [rbp-0xc],0x1
+    134c:	cmp    DWORD PTR [rbp-0xc],0x5db
+    1353:	jle    1262 <multiply+0x14>
+    1359:	nop
+    135a:	nop
+    135b:	pop    rbp
+    135c:	ret
+
