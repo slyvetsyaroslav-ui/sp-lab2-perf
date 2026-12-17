@@ -1,0 +1,8 @@
+checksum: 45562459500
+
+ Performance counter stats for 'system wide':
+
+              9,34 Joules power/energy-pkg/                                                     
+
+       0,848777795 seconds time elapsed
+

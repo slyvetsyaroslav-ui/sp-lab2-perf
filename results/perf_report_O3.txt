@@ -1,0 +1,736 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 650  of event 'cpu/cycles/P'
+# Event count (approx.): 2938384989
+#
+# Children      Self  Command    Shared Object      Symbol                                   
+# ........  ........  .........  .................  .........................................
+#
+   100.00%     0.00%  matmul_O3  matmul_O3          [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               call_init (inlined)
+               __libc_start_call_main
+               |          
+               |--97.24%--multiply
+               |          |          
+               |          |--3.04%--asm_sysvec_apic_timer_interrupt
+               |          |          |          
+               |          |           --2.89%--sysvec_apic_timer_interrupt
+               |          |                     __sysvec_apic_timer_interrupt
+               |          |                     hrtimer_interrupt
+               |          |                     __hrtimer_run_queues
+               |          |                     |          
+               |          |                      --2.58%--tick_nohz_handler
+               |          |                                |          
+               |          |                                 --2.28%--update_process_times
+               |          |                                           |          
+               |          |                                            --1.82%--sched_tick
+               |          |                                                      |          
+               |          |                                                       --1.21%--sched_balance_trigger
+               |          |                                                                 nohz_balancer_kick
+               |          |                                                                 |          
+               |          |                                                                  --0.76%--sched_use_asym_prio.isra.0
+               |          |                                                                            |          
+               |          |                                                                             --0.61%--idle_cpu
+               |          |          
+               |           --1.07%--asm_exc_page_fault
+               |                     |          
+               |                      --0.77%--exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                handle_pte_fault
+               |          
+                --2.45%--init_matrices
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          |          
+                           --2.20%--handle_mm_fault
+                                     |          
+                                      --1.97%--__handle_mm_fault
+                                                handle_pte_fault
+                                                do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+   100.00%     0.00%  matmul_O3  libc.so.6          [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               call_init (inlined)
+               __libc_start_call_main
+               |          
+               |--97.24%--multiply
+               |          |          
+               |          |--3.04%--asm_sysvec_apic_timer_interrupt
+               |          |          |          
+               |          |           --2.89%--sysvec_apic_timer_interrupt
+               |          |                     __sysvec_apic_timer_interrupt
+               |          |                     hrtimer_interrupt
+               |          |                     __hrtimer_run_queues
+               |          |                     |          
+               |          |                      --2.58%--tick_nohz_handler
+               |          |                                |          
+               |          |                                 --2.28%--update_process_times
+               |          |                                           |          
+               |          |                                            --1.82%--sched_tick
+               |          |                                                      |          
+               |          |                                                       --1.21%--sched_balance_trigger
+               |          |                                                                 nohz_balancer_kick
+               |          |                                                                 |          
+               |          |                                                                  --0.76%--sched_use_asym_prio.isra.0
+               |          |                                                                            |          
+               |          |                                                                             --0.61%--idle_cpu
+               |          |          
+               |           --1.07%--asm_exc_page_fault
+               |                     |          
+               |                      --0.77%--exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                handle_pte_fault
+               |          
+                --2.45%--init_matrices
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          |          
+                           --2.20%--handle_mm_fault
+                                     |          
+                                      --1.97%--__handle_mm_fault
+                                                handle_pte_fault
+                                                do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+   100.00%     0.00%  matmul_O3  libc.so.6          [.] call_init (inlined)
+            |
+            ---call_init (inlined)
+               __libc_start_call_main
+               |          
+               |--97.24%--multiply
+               |          |          
+               |          |--3.04%--asm_sysvec_apic_timer_interrupt
+               |          |          |          
+               |          |           --2.89%--sysvec_apic_timer_interrupt
+               |          |                     __sysvec_apic_timer_interrupt
+               |          |                     hrtimer_interrupt
+               |          |                     __hrtimer_run_queues
+               |          |                     |          
+               |          |                      --2.58%--tick_nohz_handler
+               |          |                                |          
+               |          |                                 --2.28%--update_process_times
+               |          |                                           |          
+               |          |                                            --1.82%--sched_tick
+               |          |                                                      |          
+               |          |                                                       --1.21%--sched_balance_trigger
+               |          |                                                                 nohz_balancer_kick
+               |          |                                                                 |          
+               |          |                                                                  --0.76%--sched_use_asym_prio.isra.0
+               |          |                                                                            |          
+               |          |                                                                             --0.61%--idle_cpu
+               |          |          
+               |           --1.07%--asm_exc_page_fault
+               |                     |          
+               |                      --0.77%--exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                handle_pte_fault
+               |          
+                --2.45%--init_matrices
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          |          
+                           --2.20%--handle_mm_fault
+                                     |          
+                                      --1.97%--__handle_mm_fault
+                                                handle_pte_fault
+                                                do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+   100.00%     0.00%  matmul_O3  libc.so.6          [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               |          
+               |--97.24%--multiply
+               |          |          
+               |          |--3.04%--asm_sysvec_apic_timer_interrupt
+               |          |          |          
+               |          |           --2.89%--sysvec_apic_timer_interrupt
+               |          |                     __sysvec_apic_timer_interrupt
+               |          |                     hrtimer_interrupt
+               |          |                     __hrtimer_run_queues
+               |          |                     |          
+               |          |                      --2.58%--tick_nohz_handler
+               |          |                                |          
+               |          |                                 --2.28%--update_process_times
+               |          |                                           |          
+               |          |                                            --1.82%--sched_tick
+               |          |                                                      |          
+               |          |                                                       --1.21%--sched_balance_trigger
+               |          |                                                                 nohz_balancer_kick
+               |          |                                                                 |          
+               |          |                                                                  --0.76%--sched_use_asym_prio.isra.0
+               |          |                                                                            |          
+               |          |                                                                             --0.61%--idle_cpu
+               |          |          
+               |           --1.07%--asm_exc_page_fault
+               |                     |          
+               |                      --0.77%--exc_page_fault
+               |                                do_user_addr_fault
+               |                                handle_mm_fault
+               |                                __handle_mm_fault
+               |                                handle_pte_fault
+               |          
+                --2.45%--init_matrices
+                          asm_exc_page_fault
+                          exc_page_fault
+                          do_user_addr_fault
+                          |          
+                           --2.20%--handle_mm_fault
+                                     |          
+                                      --1.97%--__handle_mm_fault
+                                                handle_pte_fault
+                                                do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+    97.24%    93.58%  matmul_O3  matmul_O3          [.] multiply
+            |          
+            |--93.58%--_start
+            |          __libc_start_main@@GLIBC_2.34
+            |          call_init (inlined)
+            |          __libc_start_call_main
+            |          multiply
+            |          
+             --3.65%--multiply
+                       |          
+                       |--2.89%--asm_sysvec_apic_timer_interrupt
+                       |          sysvec_apic_timer_interrupt
+                       |          __sysvec_apic_timer_interrupt
+                       |          hrtimer_interrupt
+                       |          __hrtimer_run_queues
+                       |          |          
+                       |           --2.58%--tick_nohz_handler
+                       |                     |          
+                       |                      --2.28%--update_process_times
+                       |                                |          
+                       |                                 --1.82%--sched_tick
+                       |                                           |          
+                       |                                            --1.21%--sched_balance_trigger
+                       |                                                      nohz_balancer_kick
+                       |                                                      |          
+                       |                                                       --0.76%--sched_use_asym_prio.isra.0
+                       |                                                                 |          
+                       |                                                                  --0.61%--idle_cpu
+                       |          
+                        --0.61%--asm_exc_page_fault
+
+     3.52%     0.29%  matmul_O3  [kernel.kallsyms]  [.] asm_exc_page_fault
+            |          
+             --3.24%--asm_exc_page_fault
+                       |          
+                        --2.93%--exc_page_fault
+                                  do_user_addr_fault
+                                  |          
+                                   --2.68%--handle_mm_fault
+                                             |          
+                                              --2.45%--__handle_mm_fault
+                                                        handle_pte_fault
+                                                        |          
+                                                         --1.68%--do_anonymous_page
+                                                                   |          
+                                                                   |--0.99%--folio_add_new_anon_rmap
+                                                                   |          
+                                                                    --0.69%--alloc_anon_folio
+
+     3.22%     0.00%  matmul_O3  [kernel.kallsyms]  [.] exc_page_fault
+            |
+            ---exc_page_fault
+               do_user_addr_fault
+               |          
+                --2.96%--handle_mm_fault
+                          |          
+                           --2.73%--__handle_mm_fault
+                                     handle_pte_fault
+                                     |          
+                                      --1.97%--do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+     3.22%     0.00%  matmul_O3  [kernel.kallsyms]  [.] do_user_addr_fault
+            |
+            ---do_user_addr_fault
+               |          
+                --2.96%--handle_mm_fault
+                          |          
+                           --2.73%--__handle_mm_fault
+                                     handle_pte_fault
+                                     |          
+                                      --1.97%--do_anonymous_page
+                                                |          
+                                                |--0.99%--folio_add_new_anon_rmap
+                                                |          
+                                                 --0.97%--alloc_anon_folio
+                                                           |          
+                                                            --0.62%--vma_alloc_folio_noprof
+                                                                      alloc_pages_mpol
+                                                                      __alloc_frozen_pages_noprof
+                                                                      get_page_from_freelist
+
+     3.11%     0.15%  matmul_O3  [kernel.kallsyms]  [.] handle_mm_fault
+            |          
+             --2.96%--handle_mm_fault
+                       |          
+                        --2.73%--__handle_mm_fault
+                                  handle_pte_fault
+                                  |          
+                                   --1.97%--do_anonymous_page
+                                             |          
+                                             |--0.99%--folio_add_new_anon_rmap
+                                             |          
+                                              --0.97%--alloc_anon_folio
+                                                        |          
+                                                         --0.62%--vma_alloc_folio_noprof
+                                                                   alloc_pages_mpol
+                                                                   __alloc_frozen_pages_noprof
+                                                                   get_page_from_freelist
+
+     3.04%     0.00%  matmul_O3  [kernel.kallsyms]  [.] asm_sysvec_apic_timer_interrupt
+            |
+            ---asm_sysvec_apic_timer_interrupt
+               |          
+                --2.89%--sysvec_apic_timer_interrupt
+                          __sysvec_apic_timer_interrupt
+                          hrtimer_interrupt
+                          __hrtimer_run_queues
+                          |          
+                           --2.58%--tick_nohz_handler
+                                     |          
+                                      --2.28%--update_process_times
+                                                |          
+                                                 --1.82%--sched_tick
+                                                           |          
+                                                            --1.21%--sched_balance_trigger
+                                                                      nohz_balancer_kick
+                                                                      |          
+                                                                       --0.76%--sched_use_asym_prio.isra.0
+                                                                                 |          
+                                                                                  --0.61%--idle_cpu
+
+     2.89%     0.00%  matmul_O3  [kernel.kallsyms]  [.] sysvec_apic_timer_interrupt
+            |
+            ---sysvec_apic_timer_interrupt
+               __sysvec_apic_timer_interrupt
+               hrtimer_interrupt
+               __hrtimer_run_queues
+               |          
+                --2.58%--tick_nohz_handler
+                          |          
+                           --2.28%--update_process_times
+                                     |          
+                                      --1.82%--sched_tick
+                                                |          
+                                                 --1.21%--sched_balance_trigger
+                                                           nohz_balancer_kick
+                                                           |          
+                                                            --0.76%--sched_use_asym_prio.isra.0
+                                                                      |          
+                                                                       --0.61%--idle_cpu
+
+     2.89%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __sysvec_apic_timer_interrupt
+            |
+            ---__sysvec_apic_timer_interrupt
+               hrtimer_interrupt
+               __hrtimer_run_queues
+               |          
+                --2.58%--tick_nohz_handler
+                          |          
+                           --2.28%--update_process_times
+                                     |          
+                                      --1.82%--sched_tick
+                                                |          
+                                                 --1.21%--sched_balance_trigger
+                                                           nohz_balancer_kick
+                                                           |          
+                                                            --0.76%--sched_use_asym_prio.isra.0
+                                                                      |          
+                                                                       --0.61%--idle_cpu
+
+     2.89%     0.00%  matmul_O3  [kernel.kallsyms]  [.] hrtimer_interrupt
+            |
+            ---hrtimer_interrupt
+               __hrtimer_run_queues
+               |          
+                --2.58%--tick_nohz_handler
+                          |          
+                           --2.28%--update_process_times
+                                     |          
+                                      --1.82%--sched_tick
+                                                |          
+                                                 --1.21%--sched_balance_trigger
+                                                           nohz_balancer_kick
+                                                           |          
+                                                            --0.76%--sched_use_asym_prio.isra.0
+                                                                      |          
+                                                                       --0.61%--idle_cpu
+
+     2.89%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __hrtimer_run_queues
+            |
+            ---__hrtimer_run_queues
+               |          
+                --2.58%--tick_nohz_handler
+                          |          
+                           --2.28%--update_process_times
+                                     |          
+                                      --1.82%--sched_tick
+                                                |          
+                                                 --1.21%--sched_balance_trigger
+                                                           nohz_balancer_kick
+                                                           |          
+                                                            --0.76%--sched_use_asym_prio.isra.0
+                                                                      |          
+                                                                       --0.61%--idle_cpu
+
+     2.73%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __handle_mm_fault
+            |
+            ---__handle_mm_fault
+               handle_pte_fault
+               |          
+                --1.97%--do_anonymous_page
+                          |          
+                          |--0.99%--folio_add_new_anon_rmap
+                          |          
+                           --0.97%--alloc_anon_folio
+                                     |          
+                                      --0.62%--vma_alloc_folio_noprof
+                                                alloc_pages_mpol
+                                                __alloc_frozen_pages_noprof
+                                                get_page_from_freelist
+
+     2.73%     0.00%  matmul_O3  [kernel.kallsyms]  [.] handle_pte_fault
+            |
+            ---handle_pte_fault
+               |          
+                --1.97%--do_anonymous_page
+                          |          
+                          |--0.99%--folio_add_new_anon_rmap
+                          |          
+                           --0.97%--alloc_anon_folio
+                                     |          
+                                      --0.62%--vma_alloc_folio_noprof
+                                                alloc_pages_mpol
+                                                __alloc_frozen_pages_noprof
+                                                get_page_from_freelist
+
+     2.58%     0.00%  matmul_O3  [kernel.kallsyms]  [.] tick_nohz_handler
+            |
+            ---tick_nohz_handler
+               |          
+                --2.28%--update_process_times
+                          |          
+                           --1.82%--sched_tick
+                                     |          
+                                      --1.21%--sched_balance_trigger
+                                                nohz_balancer_kick
+                                                |          
+                                                 --0.76%--sched_use_asym_prio.isra.0
+                                                           |          
+                                                            --0.61%--idle_cpu
+
+     2.45%     0.61%  matmul_O3  matmul_O3          [.] init_matrices
+            |          
+            |--1.84%--init_matrices
+            |          asm_exc_page_fault
+            |          exc_page_fault
+            |          do_user_addr_fault
+            |          handle_mm_fault
+            |          |          
+            |           --1.61%--__handle_mm_fault
+            |                     handle_pte_fault
+            |                     do_anonymous_page
+            |                     |          
+            |                     |--0.99%--folio_add_new_anon_rmap
+            |                     |          
+            |                      --0.62%--alloc_anon_folio
+            |                                vma_alloc_folio_noprof
+            |                                alloc_pages_mpol
+            |                                __alloc_frozen_pages_noprof
+            |                                get_page_from_freelist
+            |          
+             --0.61%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       call_init (inlined)
+                       __libc_start_call_main
+                       init_matrices
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+
+     2.28%     0.00%  matmul_O3  [kernel.kallsyms]  [.] update_process_times
+            |
+            ---update_process_times
+               |          
+                --1.82%--sched_tick
+                          |          
+                           --1.21%--sched_balance_trigger
+                                     nohz_balancer_kick
+                                     |          
+                                      --0.76%--sched_use_asym_prio.isra.0
+                                                |          
+                                                 --0.61%--idle_cpu
+
+     1.97%     0.00%  matmul_O3  [kernel.kallsyms]  [.] do_anonymous_page
+            |
+            ---do_anonymous_page
+               |          
+               |--0.99%--folio_add_new_anon_rmap
+               |          
+                --0.97%--alloc_anon_folio
+                          |          
+                           --0.62%--vma_alloc_folio_noprof
+                                     alloc_pages_mpol
+                                     __alloc_frozen_pages_noprof
+                                     get_page_from_freelist
+
+     1.82%     0.00%  matmul_O3  [kernel.kallsyms]  [.] sched_tick
+            |
+            ---sched_tick
+               |          
+                --1.21%--sched_balance_trigger
+                          nohz_balancer_kick
+                          |          
+                           --0.76%--sched_use_asym_prio.isra.0
+                                     |          
+                                      --0.61%--idle_cpu
+
+     1.21%     0.31%  matmul_O3  [kernel.kallsyms]  [.] nohz_balancer_kick
+            |          
+             --0.90%--nohz_balancer_kick
+                       |          
+                        --0.61%--sched_use_asym_prio.isra.0
+
+     1.21%     0.15%  matmul_O3  [kernel.kallsyms]  [.] sched_balance_trigger
+            |          
+             --1.06%--sched_balance_trigger
+                       nohz_balancer_kick
+                       |          
+                        --0.76%--sched_use_asym_prio.isra.0
+                                  |          
+                                   --0.61%--idle_cpu
+
+     1.20%     0.58%  matmul_O3  [kernel.kallsyms]  [.] vma_alloc_folio_noprof
+            |          
+            |--0.62%--vma_alloc_folio_noprof
+            |          alloc_pages_mpol
+            |          __alloc_frozen_pages_noprof
+            |          get_page_from_freelist
+            |          
+             --0.58%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       call_init (inlined)
+                       __libc_start_call_main
+                       init_matrices
+                       asm_exc_page_fault
+                       exc_page_fault
+                       do_user_addr_fault
+                       handle_mm_fault
+                       __handle_mm_fault
+                       handle_pte_fault
+                       do_anonymous_page
+                       folio_add_new_anon_rmap
+
+     1.06%     0.90%  matmul_O3  [kernel.kallsyms]  [k] sched_use_asym_prio.isra.0
+            |          
+             --0.90%--_start
+                       __libc_start_main@@GLIBC_2.34
+                       call_init (inlined)
+                       __libc_start_call_main
+                       multiply
+                       asm_sysvec_apic_timer_interrupt
+                       sysvec_apic_timer_interrupt
+                       __sysvec_apic_timer_interrupt
+                       hrtimer_interrupt
+                       __hrtimer_run_queues
+                       tick_nohz_handler
+                       |          
+                        --0.75%--update_process_times
+                                  sched_tick
+                                  sched_balance_trigger
+                                  nohz_balancer_kick
+                                  |          
+                                   --0.61%--sched_use_asym_prio.isra.0
+
+     0.99%     0.00%  matmul_O3  [kernel.kallsyms]  [.] folio_add_new_anon_rmap
+            |
+            ---folio_add_new_anon_rmap
+
+     0.97%     0.00%  matmul_O3  [kernel.kallsyms]  [.] alloc_anon_folio
+            |
+            ---alloc_anon_folio
+               |          
+                --0.62%--vma_alloc_folio_noprof
+                          alloc_pages_mpol
+                          __alloc_frozen_pages_noprof
+                          get_page_from_freelist
+
+     0.62%     0.00%  matmul_O3  [kernel.kallsyms]  [.] alloc_pages_mpol
+            |
+            ---alloc_pages_mpol
+               __alloc_frozen_pages_noprof
+               get_page_from_freelist
+
+     0.62%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __alloc_frozen_pages_noprof
+            |
+            ---__alloc_frozen_pages_noprof
+               get_page_from_freelist
+
+     0.62%     0.00%  matmul_O3  [kernel.kallsyms]  [.] get_page_from_freelist
+            |
+            ---get_page_from_freelist
+
+     0.61%     0.00%  matmul_O3  [kernel.kallsyms]  [.] idle_cpu
+            |
+            ---idle_cpu
+
+     0.45%     0.15%  matmul_O3  [kernel.kallsyms]  [k] _find_next_bit
+     0.42%     0.00%  matmul_O3  [kernel.kallsyms]  [.] rmqueue.isra.0
+     0.42%     0.00%  matmul_O3  [kernel.kallsyms]  [.] rmqueue_pcplist
+     0.42%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __rmqueue_pcplist
+     0.41%     0.41%  matmul_O3  [kernel.kallsyms]  [k] kernel_init_pages
+     0.41%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __folio_mod_stat
+     0.41%     0.00%  matmul_O3  [kernel.kallsyms]  [.] lruvec_stat_mod_folio
+     0.31%     0.31%  matmul_O3  matmul_O3          [.] checksum
+     0.31%     0.00%  matmul_O3  [kernel.kallsyms]  [.] do_wp_page
+     0.31%     0.00%  matmul_O3  [kernel.kallsyms]  [.] wp_page_copy
+     0.31%     0.00%  matmul_O3  [kernel.kallsyms]  [.] account_process_tick
+     0.31%     0.00%  matmul_O3  [kernel.kallsyms]  [.] account_user_time
+     0.31%     0.15%  matmul_O3  [kernel.kallsyms]  [.] update_wall_time
+     0.31%     0.15%  matmul_O3  [kernel.kallsyms]  [.] task_tick_fair
+     0.31%     0.00%  matmul_O3  [kernel.kallsyms]  [.] update_curr
+     0.26%     0.00%  matmul_O3  [kernel.kallsyms]  [.] lock_vma_under_rcu
+     0.23%     0.23%  matmul_O3  [kernel.kallsyms]  [k] __folio_throttle_swaprate
+     0.23%     0.00%  matmul_O3  [kernel.kallsyms]  [.] count_memcg_events
+     0.20%     0.20%  matmul_O3  [kernel.kallsyms]  [k] irqentry_enter
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] __pkru_allows_pkey
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] __mem_cgroup_charge
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] folio_add_lru_vma
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] folio_add_lru
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __folio_batch_add_and_move
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] timerqueue_add
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] enqueue_hrtimer
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] __update_load_avg_se
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __rcu_read_lock
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] srso_alias_safe_ret
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] _raw_spin_lock_irq
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] pvclock_gtod_notify
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] sched_clock_noinstr
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] perf_event_task_tick
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] perf_adjust_freq_unthr_context
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] perf_adjust_freq_unthr_events
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] perf_ibs_start
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __rcu_read_unlock
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] __timekeeping_advance
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] tick_do_update_jiffies64
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] timekeeping_update_from_shadow
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] raw_notifier_call_chain
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] notifier_call_chain
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] acct_account_cputime
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] update_se
+     0.15%     0.00%  matmul_O3  [kernel.kallsyms]  [.] cpuacct_charge
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] native_sched_clock
+     0.15%     0.15%  matmul_O3  [kernel.kallsyms]  [k] __irqentry_text_end
+     0.13%     0.13%  matmul_O3  [kernel.kallsyms]  [k] mas_walk
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [k] smp_call_function_many_cond
+     0.00%     0.00%  matmul_O3  [unknown]          [k] 0x000076ffb32f800b
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] entry_SYSCALL_64_after_hwframe
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] do_syscall_64
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] x64_sys_call
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] __x64_sys_execve
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] do_execveat_common.isra.0
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] bprm_execve
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] bprm_execve.part.0
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] exec_binprm
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] load_elf_binary
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] setup_arg_pages
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] relocate_vma_down
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] move_page_tables
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] move_ptes
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] flush_tlb_mm_range
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] native_flush_tlb_multi
+     0.00%     0.00%  matmul_O3  [kernel.kallsyms]  [.] on_each_cpu_cond_mask
+     0.00%     0.00%  perf-exec  [unknown]          [k] 0x000076ffb32f800b
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] entry_SYSCALL_64_after_hwframe
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] do_syscall_64
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] x64_sys_call
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] __x64_sys_execve
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] do_execveat_common.isra.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] bprm_execve
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] bprm_execve.part.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] exec_binprm
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] load_elf_binary
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] begin_new_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_enable_on_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] ctx_resched
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] x86_pmu_enable
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] amd_pmu_enable_all
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] x86_pmu_enable_event
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] perf_event_update_userpage
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] ctx_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] visit_groups_merge.constprop.0.isra.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] merge_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] event_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_ibs_add
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_ibs_start
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] cyc2ns_read_begin
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] native_sched_clock
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#
