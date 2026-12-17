@@ -1,0 +1,21 @@
+checksum: 45562459500
+
+ Performance counter stats for './matmul_O0':
+
+                59      context-switches                 #      8,7 cs/sec  cs_per_second     
+                 4      cpu-migrations                   #      0,6 migrations/sec  migrations_per_second
+            17 643      page-faults                      #   2607,5 faults/sec  page_faults_per_second
+          6 766,29 msec task-clock                       #      1,0 CPUs  CPUs_utilized       
+       453 918 327      L1-dcache-load-misses            #      1,5 %  l1d_miss_rate            (42,84%)
+         6 604 916      branch-misses                    #      0,2 %  branch_miss_rate         (42,84%)
+     3 420 310 621      branches                         #    505,5 M/sec  branch_frequency     (42,85%)
+    28 804 700 609      cpu-cycles                       #      4,3 GHz  cycles_frequency       (42,87%)
+   138 697 428 010      instructions                     #      4,8 instructions  insn_per_cycle  (42,87%)
+       122 201 247      stalled-cycles-frontend          #     0,00 frontend_cycles_idle        (42,87%)
+
+       6,772053257 seconds time elapsed
+
+       6,736292000 seconds user
+       0,034996000 seconds sys
+
+

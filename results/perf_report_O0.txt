@@ -1,0 +1,234 @@
+# To display the perf.data header info, please use --header/--header-only options.
+#
+#
+# Total Lost Samples: 0
+#
+# Samples: 6K of event 'cpu/cycles/P'
+# Event count (approx.): 28821210568
+#
+# Children      Self  Command    Shared Object      Symbol                                   
+# ........  ........  .........  .................  .........................................
+#
+   100.00%     0.00%  matmul_O0  matmul_O0          [.] _start
+            |
+            ---_start
+               __libc_start_main@@GLIBC_2.34
+               call_init (inlined)
+               __libc_start_call_main
+               main
+               |          
+                --99.60%--multiply
+
+   100.00%     0.00%  matmul_O0  libc.so.6          [.] __libc_start_main@@GLIBC_2.34
+            |
+            ---__libc_start_main@@GLIBC_2.34
+               call_init (inlined)
+               __libc_start_call_main
+               main
+               |          
+                --99.60%--multiply
+
+   100.00%     0.00%  matmul_O0  libc.so.6          [.] call_init (inlined)
+            |
+            ---call_init (inlined)
+               __libc_start_call_main
+               main
+               |          
+                --99.60%--multiply
+
+   100.00%     0.00%  matmul_O0  libc.so.6          [.] __libc_start_call_main
+            |
+            ---__libc_start_call_main
+               main
+               |          
+                --99.60%--multiply
+
+   100.00%     0.00%  matmul_O0  matmul_O0          [.] main
+            |
+            ---main
+               |          
+                --99.60%--multiply
+
+    99.60%    98.99%  matmul_O0  matmul_O0          [.] multiply
+            |          
+            |--98.99%--_start
+            |          __libc_start_main@@GLIBC_2.34
+            |          call_init (inlined)
+            |          __libc_start_call_main
+            |          main
+            |          multiply
+            |          
+             --0.60%--multiply
+
+     0.44%     0.04%  matmul_O0  [kernel.kallsyms]  [k] asm_exc_page_fault
+     0.40%     0.00%  matmul_O0  [kernel.kallsyms]  [.] exc_page_fault
+     0.37%     0.02%  matmul_O0  [kernel.kallsyms]  [.] handle_mm_fault
+     0.37%     0.02%  matmul_O0  [kernel.kallsyms]  [.] do_user_addr_fault
+     0.33%     0.03%  matmul_O0  [kernel.kallsyms]  [.] __handle_mm_fault
+     0.33%     0.02%  matmul_O0  [kernel.kallsyms]  [.] handle_pte_fault
+     0.31%     0.12%  matmul_O0  matmul_O0          [.] init_matrices
+     0.28%     0.02%  matmul_O0  [kernel.kallsyms]  [.] asm_sysvec_apic_timer_interrupt
+     0.23%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sysvec_apic_timer_interrupt
+     0.20%     0.00%  matmul_O0  [kernel.kallsyms]  [.] do_wp_page
+     0.19%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __sysvec_apic_timer_interrupt
+     0.18%     0.03%  matmul_O0  [kernel.kallsyms]  [k] wp_page_copy
+     0.18%     0.02%  matmul_O0  [kernel.kallsyms]  [.] vma_alloc_folio_noprof
+     0.17%     0.02%  matmul_O0  [kernel.kallsyms]  [.] hrtimer_interrupt
+     0.15%     0.00%  matmul_O0  [kernel.kallsyms]  [.] alloc_pages_mpol
+     0.15%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __alloc_frozen_pages_noprof
+     0.15%     0.07%  matmul_O0  [kernel.kallsyms]  [k] __irqentry_text_end
+     0.14%     0.02%  matmul_O0  [kernel.kallsyms]  [.] __hrtimer_run_queues
+     0.14%     0.02%  matmul_O0  [kernel.kallsyms]  [k] tick_nohz_handler
+     0.13%     0.00%  matmul_O0  [kernel.kallsyms]  [.] do_anonymous_page
+     0.11%     0.00%  matmul_O0  [kernel.kallsyms]  [.] get_page_from_freelist
+     0.10%     0.02%  matmul_O0  [kernel.kallsyms]  [.] kernel_init_pages
+     0.09%     0.09%  matmul_O0  matmul_O0          [.] checksum
+     0.09%     0.00%  matmul_O0  [kernel.kallsyms]  [.] update_process_times
+     0.08%     0.00%  matmul_O0  [kernel.kallsyms]  [.] post_alloc_hook
+     0.08%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sched_tick
+     0.08%     0.00%  matmul_O0  [kernel.kallsyms]  [.] alloc_anon_folio
+     0.06%     0.00%  matmul_O0  [kernel.kallsyms]  [.] ptep_clear_flush
+     0.06%     0.00%  matmul_O0  [kernel.kallsyms]  [.] folio_add_lru_vma
+     0.06%     0.00%  matmul_O0  [kernel.kallsyms]  [.] folio_add_lru
+     0.06%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __folio_batch_add_and_move
+     0.05%     0.00%  matmul_O0  [kernel.kallsyms]  [.] flush_tlb_mm_range
+     0.05%     0.02%  matmul_O0  [kernel.kallsyms]  [.] tick_do_update_jiffies64
+     0.05%     0.00%  matmul_O0  [kernel.kallsyms]  [.] update_wall_time
+     0.05%     0.00%  matmul_O0  [kernel.kallsyms]  [.] task_tick_fair
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [.] folio_batch_move_lru
+     0.03%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __timekeeping_advance
+     0.03%     0.00%  matmul_O0  [kernel.kallsyms]  [.] timekeeping_update_from_shadow
+     0.03%     0.03%  matmul_O0  [kernel.kallsyms]  [k] rmqueue_bulk
+     0.03%     0.03%  matmul_O0  [kernel.kallsyms]  [k] __hrtimer_next_event_base
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [.] percpu_counter_add_batch
+     0.03%     0.00%  matmul_O0  [kernel.kallsyms]  [.] error_entry
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [.] hrtimer_update_next_event
+     0.03%     0.00%  matmul_O0  [kernel.kallsyms]  [.] irq_exit_rcu
+     0.03%     0.00%  matmul_O0  [kernel.kallsyms]  [.] rmqueue.isra.0
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [.] __irq_exit_rcu
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [k] clockevents_program_event
+     0.03%     0.02%  matmul_O0  [kernel.kallsyms]  [k] update_curr
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] lru_gen_add_folio
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] lru_add
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] lruvec_stat_mod_folio
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] __mem_cgroup_charge
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [k] smp_call_function_many_cond
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] native_flush_tlb_multi
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] on_each_cpu_cond_mask
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] irqentry_exit
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __folio_throttle_swaprate
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] blk_cgroup_congested
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] tmigr_update_events
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] __rcu_read_lock
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] update_vsyscall
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] rmqueue_pcplist
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __rmqueue_pcplist
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] lock_vma_under_rcu
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] mas_walk
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] calc_timer_values
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sched_balance_trigger
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] nohz_balancer_kick
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] set_ptes.isra.0
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] vm_normal_page
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_event_task_tick
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_adjust_freq_unthr_context
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_adjust_freq_unthr_events
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_ibs_stop
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] hrtimer_forward
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] folios_put_refs
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] _raw_spin_lock_irqsave
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [k] sched_clock_noinstr
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [k] native_sched_clock
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] sched_clock
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sched_clock_cpu
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] pte_offset_map_lock
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] flush_tlb_func
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] native_flush_tlb_one_user
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] raw_spin_rq_lock_nested.constprop.0
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] propagate_entity_load_avg
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] native_read_msr
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] call_function_single_prep_ipi
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] tick_program_event
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] ktime_get
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] delay_halt_mwaitx
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] handle_softirqs
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] run_timer_softirq
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] tmigr_handle_remote
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] tmigr_handle_remote_up
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] tmigr_handle_remote_cpu
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] timer_expire_remote
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __run_timers
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] call_timer_fn
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] fq_flush_timeout
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] amd_iommu_flush_iotlb_all
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] domain_flush_complete
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] iommu_completion_wait.isra.0
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __const_udelay
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] delay_halt
+     0.02%     0.00%  matmul_O0  [kernel.kallsyms]  [.] delay_halt.part.0
+     0.02%     0.02%  matmul_O0  [kernel.kallsyms]  [k] hrtimer_run_queues
+     0.01%     0.01%  matmul_O0  [kernel.kallsyms]  [k] charge_memcg
+     0.01%     0.00%  matmul_O0  [kernel.kallsyms]  [.] irqentry_enter
+     0.01%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sync_regs
+     0.00%     0.00%  matmul_O0  [unknown]          [k] 0x00007bee6f2f800b
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] entry_SYSCALL_64_after_hwframe
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] do_syscall_64
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] x64_sys_call
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __x64_sys_execve
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] do_execveat_common.isra.0
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] bprm_execve
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] bprm_execve.part.0
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] exec_binprm
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] load_elf_binary
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] setup_arg_pages
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] relocate_vma_down
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] move_page_tables
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] move_ptes
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] asm_sysvec_reschedule_ipi
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] sysvec_reschedule_ipi
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] event_sched_in
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] schedule
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __schedule
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] finish_task_switch.isra.0
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] __perf_event_task_sched_in
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_event_sched_in
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] ctx_sched_in
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] visit_groups_merge.constprop.0.isra.0
+     0.00%     0.00%  perf-exec  [unknown]          [k] 0x00007bee6f2f800b
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] entry_SYSCALL_64_after_hwframe
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] do_syscall_64
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] x64_sys_call
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] __x64_sys_execve
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] do_execveat_common.isra.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] bprm_execve
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] bprm_execve.part.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] exec_binprm
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] load_elf_binary
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] begin_new_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_enable_on_exec
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] ctx_resched
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] x86_pmu_enable
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] amd_pmu_enable_all
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] x86_pmu_enable_event
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_event_groups_next
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [k] perf_event_update_userpage
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] merge_sched_in
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_ibs_add
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [.] perf_ibs_start
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] perf_event_update_userpage
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_event_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] ctx_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] visit_groups_merge.constprop.0.isra.0
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] merge_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] event_sched_in
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_ibs_add
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] perf_ibs_start
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [.] using_native_sched_clock
+     0.00%     0.00%  perf-exec  [kernel.kallsyms]  [k] native_write_msr
+     0.00%     0.00%  matmul_O0  [kernel.kallsyms]  [k] local_clock_noinstr
+
+
+#
+# (Cannot load tips.txt file, please install perf!)
+#
